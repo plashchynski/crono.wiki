@@ -1,5 +1,3 @@
-# Web UI
-
 Crono comes with a Sinatra application that can display the current state of a Crono jobs.
 
 # Installation
